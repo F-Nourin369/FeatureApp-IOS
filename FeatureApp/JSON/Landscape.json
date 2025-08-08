@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Nile River",
+    "type": "river",
+    "description": "The longest river in Africa, flowing into the Mediterranean Sea.",
+    "imageUrl": "https://example.com/nile.jpg",
+    "location": {
+      "latitude": 30.0444,
+      "longitude": 31.2357
+    },
+    "isFavorite": true,
+    "review": 1
+  },
+  {
+    "name": "Yangtze River",
+    "type": "river",
+    "description": "The longest river in Asia and the third-longest in the world.",
+    "imageUrl": "https://example.com/yangtze.jpg",
+    "location": {
+      "latitude": 31.2304,
+      "longitude": 121.4737
+    },
+    "isFavorite": false,
+    "review": 1
+  },
+  {
+    "name": "Mississippi River",
+    "type": "river",
+    "description": "The second-longest river in North America, flowing from Minnesota to the Gulf of Mexico.",
+    "imageUrl": "https://example.com/mississippi.jpg",
+    "location": {
+      "latitude": 29.1566,
+      "longitude": -89.2558
+    },
+    "isFavorite": true,
+    "review": 1
+  },
+  {
+    "name": "K2",
+    "type": "mountain",
+    "description": "The second-highest mountain in the world, located in the Karakoram mountain range.",
+    "imageUrl": "https://example.com/k2.jpg",
+    "location": {
+      "latitude": 35.8817,
+      "longitude": 76.5147
+    },
+    "isFavorite": false,
+    "review": 1
+  },
+  {
+    "name": "Mount Kilimanjaro",
+    "type": "mountain",
+    "description": "Africa's highest mountain and the world's highest free-standing mountain.",
+    "imageUrl": "https://example.com/kilimanjaro.jpg",
+    "location": {
+      "latitude": -3.0674,
+      "longitude": 37.3556
+    },
+    "isFavorite": true,
+    "review": 1
+  },
+  {
+    "name": "Matterhorn",
+    "type": "mountain",
+    "description": "A distinctive pyramid-shaped peak in the Alps, straddling the border between Switzerland and Italy.",
+    "imageUrl": "https://example.com/matterhorn.jpg",
+    "location": {
+      "latitude": 45.9766,
+      "longitude": 7.6585
+    },
+    "isFavorite": true,
+    "review": 1
+  },
+  {
+    "name": "Death Valley",
+    "type": "land",
+    "description": "A desert valley in Eastern California, known for being the hottest place on Earth.",
+    "imageUrl": "https://example.com/death_valley.jpg",
+    "location": {
+      "latitude": 36.5054,
+      "longitude": -117.0794
+    },
+    "isFavorite": false,
+    "review": 0
+  },
+  {
+    "name": "Mount Fuji",
+    "type": "mountain",
+    "description": "Japan's highest mountain and an active stratovolcano.",
+    "imageUrl": "https://example.com/fuji.jpg",
+    "location": {
+      "latitude": 35.3606,
+      "longitude": 138.7292
+    },
+    "isFavorite": true,
+    "review": 1
+  },
+  {
+    "name": "Great Barrier Reef",
+    "type": "land",
+    "description": "The world's largest coral reef system, off the coast of Queensland, Australia.",
+    "imageUrl": "https://example.com/great_barrier_reef.jpg",
+    "location": {
+      "latitude": -18.2871,
+      "longitude": 147.6992
+    },
+    "isFavorite": true,
+    "review": 1
+  },
+  {
+    "name": "Gobi Desert",
+    "type": "land",
+    "description": "A large desert and semi-desert region in Central Asia, spanning parts of China and Mongolia.",
+    "imageUrl": "https://example.com/gobi.jpg",
+    "location": {
+      "latitude": 42.9567,
+      "longitude": 103.4388
+    },
+    "isFavorite": false,
+    "review": 0
+  }
+]
